@@ -38,9 +38,9 @@ function Header({ isSidebarOpen, onToggleSidebar, pageTitle = "Dashboard", onLog
           </TooltipContent>
         </Tooltip>
 
-        <div 
-          className="header__logo" 
-          onClick={onLogoClick} 
+        <div
+          className="header__logo"
+          onClick={onLogoClick}
           style={{ cursor: onLogoClick ? 'pointer' : 'default' }}
           role={onLogoClick ? 'button' : undefined}
           tabIndex={onLogoClick ? 0 : undefined}
@@ -51,9 +51,9 @@ function Header({ isSidebarOpen, onToggleSidebar, pageTitle = "Dashboard", onLog
           }}
           aria-label={onLogoClick ? "Back to Dashboard" : undefined}
         >
-          <img src="/assets/images/HP-Logo.png" alt="H&P Logo" className="header__logo-img" />
+          <img src="/assets/images/Murphy-Logo.png" alt="Murphy Oil logo" className="header__logo-img" />
           <div className="header__logo-text">
-            <span className="header__logo-title">H&amp;P RigSafe</span>
+            <span className="header__logo-title">Computer Vision</span>
             <span className="header__logo-subtitle">{pageTitle}</span>
           </div>
         </div>
